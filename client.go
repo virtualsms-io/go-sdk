@@ -264,10 +264,8 @@ func sleepOrDone(ctx context.Context, d time.Duration) bool {
 }
 
 // mapStatusError converts a non-2xx response into the SDK's typed error
-// model per §"Error model" in the SDK spec. No-supplier-name rule applies
-// here too: the raw backend message is surfaced as-is (it never contains a
-// supplier name by contract), never anything synthesized server-side by
-// this SDK.
+// model per §"Error model" in the SDK spec. The raw backend message is
+// surfaced as-is, never anything synthesized by this SDK.
 func mapStatusError(status int, respBody []byte, mutating bool) error {
 	message := extractBackendMessage(respBody)
 

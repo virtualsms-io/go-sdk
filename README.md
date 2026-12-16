@@ -218,11 +218,6 @@ Then visit `https://pkg.go.dev/github.com/virtualsms-io/go-sdk/v2@v2.0.0` once (
 that may have wrapped a legacy activation-dispatcher API, v2 talks to `/api/v1/*` REST endpoints
 directly.
 
-## Development
-
-Run `sh scripts/check-positioning.sh` before committing copy changes. It fails on stale service
-or country counts and other banned positioning wording.
-
 ## License
 
 MIT

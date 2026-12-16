@@ -246,7 +246,7 @@ type FindCheapestResult struct {
 
 // ─── Rentals ────────────────────────────────────────────────────────────────
 //
-// Two rental tiers, reflected generically (no supplier names):
+// Two rental tiers:
 //   RentalTierFullAccess: local SIM inventory, any service, longer durations.
 //   RentalTierPlatform:   sourced via our global supplier network, locked to
 //                         ONE chosen service per number, 24/72/168h only.

@@ -74,8 +74,7 @@ func (c *VirtualSMS) RentalsAvailable(ctx context.Context, params RentalAvailabl
 
 // RentalsServices lists platform-tier services available in a country with
 // stock and retail price. Public endpoint. durationHours <= 0 defaults to
-// 24. Applies an explicit field allowlist: never forwards an internal
-// supplier-code field the backend response may include.
+// 24. Explicit field allowlist: returns only the documented fields.
 func (c *VirtualSMS) RentalsServices(ctx context.Context, countryCode string, durationHours int) ([]RentalCatalogService, error) {
 	if durationHours <= 0 {
 		durationHours = 24
